@@ -22,7 +22,7 @@ const ROLES = [
 
 const ITEMS = [
   {
-    id: "youtube", label: "YOUTUBE", handle: "@yourname", href: "https://www.youtube.com/@nirval099", icon: "🎮", barIcon: icon1, bars: 5, newBars: [0], counts: ["1,3k", "1,2k", "991", "1,6k", "781"],
+    id: "youtube", label: "YOUTUBE", handle: "@nirval099", href: "https://www.youtube.com/@nirval099", icon: "🎮", barIcon: icon1, bars: 5, newBars: [0], counts: ["1,3k", "1,2k", "991", "1,6k", "781"],
     links: ["youtube.com/shorts/Nyl3s4i8-Gk", "youtube.com/shorts/kGwnbRPDAM8",
       "youtube.com/shorts/7hi7VNbJpSg", "youtube.com/shorts/vI7V8WHYoiM", "youtube.com/shorts/2t5RRBDnVVA"],
     stats: [
@@ -31,7 +31,7 @@ const ITEMS = [
     ],
   },
   {
-    id: "twitter", label: "TWITTER / X", handle: "@yourhandle", href: "https://x.com/N1rval099", icon: "🎮", barIcon: icon2, bars: 5, newBars: [0], counts: ["8.5k", "4.2k", "3k", "1.2k", "950"],
+    id: "twitter", label: "TWITTER / X", handle: "@N1rval099", href: "https://x.com/N1rval099", icon: "🎮", barIcon: icon2, bars: 5, newBars: [0], counts: ["8.5k", "4.2k", "3k", "1.2k", "950"],
     links: [
       "x.com/N1rval099/status/2042419113239130287",
       "x.com/N1rval099/status/2042419113239130287",
@@ -45,7 +45,7 @@ const ITEMS = [
     ],
   },
   {
-    id: "tiktok", label: "TIKTOK", handle: "@yourhandle", href: "https://www.tiktok.com/@nirval099", icon: "🎮", barIcon: icon3, bars: 4, newBars: [0, 3, 5, 6], counts: ["5.1k", "3.7k", "2.2k", "1.4k", "831k", "490k", "217k"],
+    id: "tiktok", label: "TIKTOK", handle: "@nirval099", href: "https://www.tiktok.com/@nirval099", icon: "🎮", barIcon: icon3, bars: 4, newBars: [0, 3, 5, 6], counts: ["5.1k", "3.7k", "2.2k", "1.4k", "831k", "490k", "217k"],
     links: [
       "tiktok.com/@nirval099/video/7625644893003599111",
       "tiktok.com/@nirval099/video/7596220967668518200",
@@ -59,7 +59,7 @@ const ITEMS = [
     ],
   },
   {
-    id: "gmail", label: "GMAIL", handle: "@yourhandle", href: "soiialvaro@gmail.com", icon: "📧", barIcon: icon3, bars: 0, newBars: [], counts: [], links: [],
+    id: "gmail", label: "GMAIL", handle: "soiialvaro@gmail.com", href: "soiialvaro@gmail.com", icon: "📧", barIcon: icon3, bars: 0, newBars: [], counts: [], links: [],
     stats: [
       { tag: "FOL", value: "10K", color: "#00f2ea" },
       { tag: "LKS", value: "66K", color: "#ff0050" },
